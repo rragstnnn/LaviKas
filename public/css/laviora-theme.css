@@ -1,0 +1,55 @@
+/* Tema warna KasApp / Laviora Picture
+   Taruh di: public/css/laviora-theme.css
+   Ganti 4 nilai di bawah ini untuk mengubah seluruh warna aplikasi. */
+:root {
+  --lv-primary: #7A7A73;       /* warna utama: tombol, menu aktif (kuning) */
+  --lv-primary-dark: #605B51;  /* warna saat hover/ditekan (kuning tua) */
+  --lv-sidebar: #2C2C2C;       /* warna sidebar & panel kiri login (hitam) */
+  --lv-bg: #f3f4f6;            /* warna latar halaman (kuning muda) */
+
+    /* Bootstrap ikut memakai warna utama (text-primary, bg-primary, link) */
+    --bs-primary: var(--lv-primary);
+    --bs-primary-rgb: 234, 179, 8;
+    --bs-link-color: var(--lv-primary);
+    --bs-link-hover-color: var(--lv-primary-dark);
+}
+
+body { background-color: var(--lv-bg); }
+
+/* Tombol .btn-primary */
+.btn-primary {
+    --bs-btn-bg: var(--lv-primary);
+    --bs-btn-border-color: var(--lv-primary);
+    --bs-btn-hover-bg: var(--lv-primary-dark);
+    --bs-btn-hover-border-color: var(--lv-primary-dark);
+    --bs-btn-active-bg: var(--lv-primary-dark);
+    --bs-btn-active-border-color: var(--lv-primary-dark);
+    --bs-btn-disabled-bg: var(--lv-primary);
+    --bs-btn-disabled-border-color: var(--lv-primary);
+    --bs-btn-focus-shadow-rgb: 234, 179, 8;
+}
+
+/* Sidebar dan panel kiri halaman login (class bg-dark) */
+.bg-dark { background-color: var(--lv-sidebar) !important; }
+
+/* Menu sidebar yang sedang aktif */
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link { background-color: var(--lv-primary); }
+
+/* Hijau (kas masuk) dan merah (kas keluar) sengaja TIDAK diubah
+   supaya arti warnanya tetap jelas. */
+
+/* Menebalkan ikon di sidebar */
+.sidebar .bi::before,
+.nav-link .bi::before {
+  -webkit-text-stroke: 0.6px; /* Atur ketebalan (coba 0.5px - 0.8px) */
+}
+
+/* Menebalkan seluruh ikon Bootstrap di semua halaman */
+.bi::before,
+[class^="bi-"]::before,
+[class*=" bi-"]::before {
+  -webkit-text-stroke: 0.6px;
+}
+
+
